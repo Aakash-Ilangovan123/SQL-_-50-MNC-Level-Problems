@@ -23,4 +23,42 @@ Each problem focuses on:
 
 ---
 
-## 📂 Project Structure
+
+## 📄 Full Document
+
+You can access the complete compiled document here:  
+👉 https://drive.google.com/file/d/1vvdJSK5sBn72wBdmH2InAcV5Vnhq8sV6/view?usp=sharing
+
+---
+
+## 💡 Key Learnings
+
+- Improved ability to break down complex problems into smaller steps  
+- Gained deeper understanding of **advanced SQL concepts**  
+- Learned to write **clean, readable, and optimized queries**  
+
+---
+
+## 📈 Tips for Practice
+
+- ✔️ Stay consistent — practice daily  
+- ✔️ Focus on logic before writing queries  
+- ✔️ Try multiple approaches to the same problem  
+- ✔️ Learn from mistakes and optimize solutions  
+
+---
+
+## 🤝 Contributions & Feedback
+
+Feedback, suggestions, and alternative solutions are always welcome.  
+Feel free to fork this repo or raise an issue.
+
+---
+
+## 📬 Connect with Me
+
+If you're interested in data analytics, SQL, or similar topics, feel free to connect!
+
+---
+
+⭐ If you find this helpful, consider giving it a star!
